@@ -3,7 +3,7 @@
 - string的操作有：
  > 1. \<string\>.split() : 分解string
  > 2. \<string\>[-1] : string中的最后一个字符
-###Python中的list
+### Python中的list
 - list中可以有list等等一系列元素
 - list的操作函数有：
  > 1. \<list\>.append(\<value\>) :在list尾部添加value
