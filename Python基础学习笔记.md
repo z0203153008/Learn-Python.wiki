@@ -1,4 +1,3 @@
-# Python学习笔记
 ### Python中的string
 - string是个常量
 - string的操作有：
